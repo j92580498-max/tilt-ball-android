@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+gradle-app.setting
+
+# Android
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+
+# Keystore (do not commit real keystores)
+*.jks
+*.keystore
+!debug.keystore
+
+# APK output (released via GitHub Releases instead)
+*.apk
+!releases/*.apk
